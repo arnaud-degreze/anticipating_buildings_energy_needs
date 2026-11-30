@@ -11,3 +11,5 @@ wheels/
 
 .pytest_cache/
 .ipynb_checkpoints/
+
+/data/clean_data.csv
